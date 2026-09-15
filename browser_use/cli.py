@@ -395,6 +395,8 @@ def _dispatch(args: list[str]) -> tuple[int | None, str]:
 			raise
 		import traceback
 
+import utils.transport
+import utils.session
 		traceback.print_exc()
 		print(_unknown_helper_message(name), file=sys.stderr)
 		return 2, args[0] if args else 'run'

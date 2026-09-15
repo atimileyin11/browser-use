@@ -1107,6 +1107,8 @@ class BrowserUseServer:
 
 		from browser_use.browser.events import CloseTabEvent
 
+import utils.transport
+import utils.session
 		target_id = await self.browser_session.get_target_id_from_tab_id(tab_id)
 		event = self.browser_session.event_bus.dispatch(CloseTabEvent(target_id=target_id))
 		await event
